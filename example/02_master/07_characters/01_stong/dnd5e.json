@@ -12,7 +12,7 @@
     {
       "name": "Плут",
       "subtype": "Мистический ловкач",
-      "level": 16,
+      "level": 19,
       "hit_die": 8
     }
   ],
@@ -40,17 +40,17 @@
       }
     }
   ],
-  "xp": 210900,
+  "xp": 354000,
   "speed": {
-    "Walk": 30
+    "Walk": 40
   },
   "hit_points": {
-    "max": 128,
-    "current": 128,
+    "max": 162,
+    "current": 162,
     "temporary": 0,
     "dice": [
       {
-        "count": 16,
+        "count": 19,
         "sides": 8
       }
     ]
@@ -59,7 +59,7 @@
     "str": 8,
     "dex": 26,
     "con": 10,
-    "int": 14,
+    "int": 16,
     "wis": 10,
     "cha": 8
   },
@@ -90,12 +90,17 @@
   "armor_proficiencies": [
     "Light Armor"
   ],
-  "proficiency_bonus": 5,
+  "proficiency_bonus": 6,
   "ability_score_bonuses": [
     {
       "ability": "dex",
       "base_score": 20,
       "bonus": 6
+    },
+    {
+      "ability": "int",
+      "base_score": 14,
+      "bonus": 2
     }
   ],
   "weapons": [
@@ -113,7 +118,7 @@
         },
         "type": "Piercing"
       },
-      "attack_bonus": 13,
+      "attack_bonus": 14,
       "description": "+7 во время критической атаки"
     },
     {
@@ -130,7 +135,7 @@
         },
         "type": "Piercing"
       },
-      "attack_bonus": 13
+      "attack_bonus": 14
     },
     {
       "name": "Кинжал",
@@ -146,7 +151,7 @@
         },
         "type": "Piercing"
       },
-      "attack_bonus": 13
+      "attack_bonus": 14
     },
     {
       "name": "Кинжал",
@@ -162,7 +167,7 @@
         },
         "type": "Piercing"
       },
-      "attack_bonus": 13
+      "attack_bonus": 14
     }
   ],
   "equipment": [
@@ -189,5 +194,78 @@
       "description": "надфиль\nнабор отмычек\nнебольшое зеркальце с металлической рукояткой\nнабор ножниц с узкими лезвиями\nпара щипцов"
     }
   ],
-  "spells": []
+  "spells": [
+    {
+      "name": "Малая иллюзия [Minor illusion]",
+      "level": "Cantrip",
+      "description": "Создаёт иллюзорный звук или изображение предмета.",
+      "casting_time": "1 действие",
+      "range_area": "30 футов",
+      "components": [
+        "S",
+        "M"
+      ],
+      "duration": "1 минута",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/154-minor-illusion/"
+      }
+    },
+    {
+      "name": "Злая насмешка [Vicious mockery]",
+      "level": "Cantrip",
+      "description": "При провале спасброска Мудрости цель получает психический урон и помеху на следующую атаку до конца своего следующего хода.",
+      "casting_time": "1 действие",
+      "range_area": "60 футов",
+      "components": [
+        "V"
+      ],
+      "duration": "Мгновенная",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/112-vicious-mockery/"
+      }
+    },
+    {
+      "name": "Волшебная рука [Mage hand]",
+      "level": "Cantrip",
+      "description": "Призрачная рука позволяет взаимодействовать с предметами на расстоянии.",
+      "casting_time": "1 действие",
+      "range_area": "30 футов",
+      "components": [
+        "V",
+        "S"
+      ],
+      "duration": "1 минута",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/26-mage-hand/"
+      }
+    },
+    {
+      "name": "Луч холода [Ray of frost]",
+      "level": "Cantrip",
+      "description": "При попадании луч наносит урон холодом и снижает скорость цели на 10 футов до начала следующего хода заклинателя.",
+      "casting_time": "1 действие",
+      "range_area": "60 футов",
+      "components": [
+        "V",
+        "S"
+      ],
+      "duration": "Мгновенная",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/149-ray-of-frost/"
+      }
+    }
+  ],
+  "spellcasting": {
+    "ability": "int",
+    "slots": {
+      "1": 4,
+      "2": 3,
+      "3": 3,
+      "4": 1
+    }
+  }
 }
