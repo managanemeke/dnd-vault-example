@@ -257,6 +257,77 @@
         "text": "D&D.su",
         "href": "https://dnd.su/spells/149-ray-of-frost/"
       }
+    },
+    {
+      "name": "Возрождение [Revivify]",
+      "level": "3",
+      "description": "Возвращает к жизни с 1 хитом существо, умершее в последнюю минуту от причины, отличной от старости.",
+      "casting_time": "1 действие",
+      "range_area": "Касание",
+      "components": [
+        "V",
+        "S",
+        "M"
+      ],
+      "material": "Бриллианты общей стоимостью 300 зм, которые расходуются при наложении.",
+      "duration": "Мгновенная",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/24-revivify/"
+      }
+    },
+    {
+      "name": "Ускорение [Haste]",
+      "level": "3",
+      "description": "Удваивает скорость согласной цели, повышает её КД на 2 и даёт преимущество на спасброски Ловкости. Каждый ход цель получает дополнительное действие для одной атаки оружием, Рывка, Отхода, Засады или Использования предмета. Когда эффект заканчивается, цель пропускает движение и действия до конца своего следующего хода.",
+      "casting_time": "1 действие",
+      "range_area": "30 футов",
+      "components": [
+        "V",
+        "S",
+        "M"
+      ],
+      "material": "Стружка корня лакрицы.",
+      "concentration": true,
+      "duration": "До 1 минуты",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/100-haste/"
+      }
+    },
+    {
+      "name": "Пылающие стрелы [Flame arrows]",
+      "level": "3",
+      "description": "Зачаровывает колчан. Первые 12 стрел или болтов, извлечённых из него, при попадании наносят дополнительно 1к6 урона огнём.",
+      "casting_time": "1 действие",
+      "range_area": "Касание",
+      "components": [
+        "V",
+        "S"
+      ],
+      "concentration": true,
+      "duration": "До 1 часа",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/405-flame-arrows/"
+      }
+    },
+    {
+      "name": "Высшая невидимость [Greater invisibility]",
+      "level": "4",
+      "description": "Делает цель и её снаряжение невидимыми. Цель сохраняет невидимость при атаках и наложении заклинаний.",
+      "casting_time": "1 действие",
+      "range_area": "Касание",
+      "components": [
+        "V",
+        "S"
+      ],
+      "concentration": true,
+      "duration": "До 1 минуты",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/38-greater-invisibility/"
+      }
     }
   ],
   "spellcasting": {
