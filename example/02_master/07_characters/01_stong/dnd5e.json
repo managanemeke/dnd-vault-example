@@ -327,6 +327,58 @@
       }
     },
     {
+      "name": "Невидимость [Invisibility]",
+      "level": "2",
+      "description": "Существо и его снаряжение становятся невидимыми. Эффект для цели заканчивается, когда она атакует или накладывает заклинание.",
+      "casting_time": "1 действие",
+      "range_area": "Касание",
+      "components": [
+        "V",
+        "S",
+        "M"
+      ],
+      "material": "Ресница в смоле.",
+      "concentration": true,
+      "duration": "До 1 часа",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/183-invisibility/"
+      }
+    },
+    {
+      "name": "Отражения [Mirror image]",
+      "level": "2",
+      "description": "Создаёт три иллюзорные копии заклинателя. Когда его атакуют, бросок к20 определяет, перенаправляется ли атака на копию. Попадание уничтожает копию.",
+      "casting_time": "1 действие",
+      "range_area": "На себя",
+      "components": [
+        "V",
+        "S"
+      ],
+      "duration": "1 минута",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/218-mirror-image/"
+      }
+    },
+    {
+      "name": "Теневой клинок [Shadow blade]",
+      "level": "2",
+      "description": "Создаёт в руке клинок, который при попадании наносит 2к8 психического урона. Если цель находится в тусклом свете или темноте, атака этим клинком совершается с преимуществом.",
+      "casting_time": "1 бонусное действие",
+      "range_area": "На себя",
+      "components": [
+        "V",
+        "S"
+      ],
+      "concentration": true,
+      "duration": "До 1 минуты",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/470-shadow-blade/"
+      }
+    },
+    {
       "name": "Возрождение [Revivify]",
       "level": "3",
       "description": "Возвращает к жизни с 1 хитом существо, умершее в последнюю минуту от причины, отличной от старости.",
