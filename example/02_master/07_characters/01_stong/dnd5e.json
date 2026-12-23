@@ -6,14 +6,22 @@
   },
   "race": {
     "name": "Гоблин",
-    "size": "Small"
+    "size": "Small",
+    "source": {
+      "text": "D&D.su",
+      "href": "https://dnd.su/race/166-goblin/"
+    }
   },
   "classes": [
     {
       "name": "Плут",
       "subtype": "Мистический ловкач",
       "level": 19,
-      "hit_die": 8
+      "hit_die": 8,
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/class/99-rogue/"
+      }
     }
   ],
   "background": {
@@ -166,6 +174,22 @@
           "mod": 8
         },
         "type": "Piercing"
+      },
+      "attack_bonus": 14
+    },
+    {
+      "name": "Теневой клинок",
+      "source": {
+        "text": "D&D.su",
+        "href": "https://dnd.su/spells/470-shadow-blade/"
+      },
+      "damage": {
+        "dice": {
+          "count": 2,
+          "sides": 8,
+          "mod": 8
+        },
+        "type": "Psychic"
       },
       "attack_bonus": 14
     }
